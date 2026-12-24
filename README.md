@@ -2,6 +2,8 @@
 
 A personal data science project exploring whether NBA player statistics can predict All-Star selections, identify possible snubs, and reveal limitations in conventional box-score data.
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=allstar)
+
 ## Project Overview
 
 This project started with a relatively simple question:
